@@ -3,117 +3,108 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Marcos Flores Panadero — Mechanical Engineering</title>
-<meta name="description" content="Marcos Flores Panadero, Mechanical Engineering student at ETSIDI-UPM (Madrid). CAD design, CAM and CNC machining projects with drawings and reports.">
+<title>Marcos Flores Panadero, Mechanical Engineering</title>
+<meta name="description" content="Mechanical Engineering student at ETSIDI-UPM (Madrid). CAD design, CAM and CNC machining projects with drawings and reports.">
 <link rel="canonical" href="https://www.marcosflorespanadero.com/">
 <link rel="alternate" hreflang="en" href="https://www.marcosflorespanadero.com/">
 <link rel="alternate" hreflang="es" href="https://www.marcosflorespanadero.es/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Marcos Flores Panadero — Mechanical Engineering">
-<meta property="og:description" content="Marcos Flores Panadero, Mechanical Engineering student at ETSIDI-UPM (Madrid). CAD design, CAM and CNC machining projects with drawings and reports.">
+<meta property="og:title" content="Marcos Flores Panadero, Mechanical Engineering">
+<meta property="og:description" content="Mechanical Engineering student at ETSIDI-UPM (Madrid). CAD design, CAM and CNC machining projects with drawings and reports.">
 <meta property="og:url" content="https://www.marcosflorespanadero.com/">
 <meta property="og:image" content="https://www.marcosflorespanadero.com/foto.jpg">
 <link rel="icon" href="foto.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=Syne:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#f8f6f1;--card:#fffefb;--text:#1a1a18;--text2:#4c4c48;--text3:#6b6b65;--line:rgba(0,0,0,.14);--green:#3B6D11}
-@media (prefers-color-scheme:dark){:root{--bg:#141412;--card:#1e1e1b;--text:#f0ede6;--text2:#c0bdb5;--text3:#9a978f;--line:rgba(255,255,255,.16);--green:#97C459}}
+*{box-sizing:border-box;min-width:0;margin:0}
+:root{color-scheme:light;--o:#ff8a1f;--k:#141414}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{background:var(--bg);color:var(--text);font-family:'Syne',sans-serif;font-size:16px;line-height:1.6}
-a{color:inherit}
-:focus-visible{outline:2px solid var(--green);outline-offset:3px}
-.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
-.mono{font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--text3)}
-nav{border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;padding-top:16px;padding-bottom:16px}
-nav a{text-decoration:none;font-size:15px;color:var(--text2)}nav a:hover{color:var(--text)}
-.langs{margin-left:auto;display:flex;gap:12px}.langs b{color:var(--text);font-weight:500}
-.hero{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;padding-top:72px;padding-bottom:72px}
-h1,h2,h3{font-family:'Playfair Display',serif;line-height:1.12;text-wrap:balance}
-h1{font-size:clamp(40px,7vw,68px);margin:12px 0 20px}h1 em{font-weight:400;color:var(--text3)}
-.hero p.bio{max-width:54ch;font-size:18px;color:var(--text2)}
-.status{display:flex;align-items:center;gap:8px;margin-top:20px;color:var(--green);font-weight:600;font-size:15px}
-.status::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--green)}
-.hero img{width:200px;height:200px;border-radius:50%;object-fit:cover}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.btn{display:inline-block;padding:11px 20px;border:1px solid var(--text);border-radius:4px;text-decoration:none;font-weight:600;font-size:15px}
-.btn:hover{background:var(--text);color:var(--bg)}.btn.main{background:var(--text);color:var(--bg)}.btn.main:hover{opacity:.85}
-section{border-top:1px solid var(--line);padding:64px 0}
-h2{font-size:36px;margin-bottom:8px}.intro{color:var(--text2);margin-bottom:32px}
-.proj{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
-.pic{background:#f5f5f5;height:320px;display:flex;align-items:center;justify-content:center;padding:16px;border-bottom:1px solid var(--line)}
-.pic img{max-width:100%;max-height:100%;width:auto;height:auto}
-.pic.white{background:#fff}
-.body{padding:24px;display:flex;flex-direction:column;gap:14px;flex:1;align-items:flex-start}
-h3{font-size:23px}.body p{color:var(--text2)}
-.tags{color:var(--text3)}
-.body .btn{margin-top:auto}
-.row{display:grid;grid-template-columns:190px 1fr;gap:4px 32px;padding:22px 0;border-top:1px solid var(--line)}
-.row:first-of-type{border-top:0}.row h3{font-size:21px}.row .org{color:var(--text3);font-size:15px}.row p{color:var(--text2);margin-top:6px;max-width:62ch}
-.row .mono{padding-top:5px}
-dl{display:grid;grid-template-columns:190px 1fr;gap:12px 32px;margin-top:24px}dt{font-weight:600}dd{color:var(--text2)}
-footer{border-top:1px solid var(--line);padding:24px 0}
-@media (max-width:720px){.hero{grid-template-columns:1fr;padding-top:40px;padding-bottom:48px}.hero img{width:120px;height:120px;order:-1}
-.proj{grid-template-columns:1fr}.row,dl{grid-template-columns:1fr}dl{gap:2px}dd{margin-bottom:14px}section{padding:48px 0}.pic{height:260px}}
+body{font:18px/1.5 Barlow,'Segoe UI',Arial,sans-serif;color:var(--k);background:#fff;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--k);outline-offset:3px}
+.in{max-width:1240px;margin:0 auto;padding:0 max(20px,4vw)}
+h1,h2{font-weight:700;line-height:1;letter-spacing:-.015em}
+h1{font-size:clamp(46px,8.2vw,112px)}h2{font-size:clamp(34px,4.6vw,60px);margin-bottom:.5em}
+h3{font-size:22px;font-weight:600;line-height:1.25}
+.top{background:var(--o)}
+.bar{display:flex;flex-wrap:wrap;gap:4px 26px;padding-top:18px;font-weight:500;font-size:17px}.bar a{text-decoration:none;padding:6px 0}.bar a:hover{text-decoration:underline}.bar a:last-child{margin-left:auto}
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:0 3vw;align-items:start}
+.hero .t{padding:clamp(40px,7vw,96px) 0 56px}
+.hero p{font-size:clamp(19px,1.7vw,23px);max-width:33em;margin-top:1.3em}.hero p+p{margin-top:.6em;font-weight:600}
+.hero img{width:100%;margin:12px 0 -150px;position:relative}
+.links{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:28px;font-weight:600;font-size:19px}.links a{padding:6px 0}
+.sec{padding-top:clamp(56px,8vw,112px)}
+.a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px 6vw;align-items:start;padding-top:190px}
+.txt p{margin-bottom:1em;max-width:32em}.txt a{font-weight:600}
+figcaption{font-size:16px;color:#555;margin-top:10px}
+.b{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px 5vw;align-items:end}
+.seq{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:#f5f5f5;margin-top:40px}.seq img{width:100%;aspect-ratio:1.12;object-fit:contain}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px 6vw;border-top:3px solid var(--k);margin-top:72px;padding-top:24px}.two p{max-width:34em;margin-top:6px}
+.cv{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:56px 6vw}
+.cv li{list-style:none;display:grid;grid-template-columns:11em minmax(0,1fr);gap:0 20px;padding:14px 0;border-top:1px solid #bbb}.cv ul{padding:0}
+dl{display:grid;grid-template-columns:7em minmax(0,1fr)}dt,dd{padding:10px 0;border-top:1px solid #bbb}dt{font-weight:600}
+.end{background:var(--o);margin-top:clamp(64px,9vw,120px);padding:clamp(40px,6vw,80px) 0}
+.end .in{display:grid;grid-template-columns:minmax(0,1fr) 170px;gap:32px;align-items:end}
+.end .m{font-size:clamp(21px,4.2vw,50px);font-weight:600;line-height:1.15;overflow-wrap:anywhere}
+.end img{width:170px}
+@media (max-width:760px){
+.bar a:last-child{margin-left:0}
+.hero{grid-template-columns:1fr}.hero .t{padding-bottom:16px}.hero img{width:78%;margin:0 0 -70px auto}
+.a,.b,.two,.cv{grid-template-columns:1fr}.a{padding-top:110px}
+.seq{grid-template-columns:repeat(2,minmax(0,1fr))}.seq img:last-child{grid-column:1/-1;max-width:70%;margin:0 auto}
+.cv li{grid-template-columns:1fr}.end .in{grid-template-columns:1fr}.end img{width:120px;order:-1}}
 </style>
 </head>
 <body>
-<nav><div class="wrap">
-<a href="#proyectos">Projects</a>
-<a href="#trayectoria">Background</a>
-<a href="#herramientas">Tools</a>
-<a href="#contacto">Contact</a>
-<span class="langs mono"><b aria-current="true">EN</b><a class="mono" href="https://www.marcosflorespanadero.es/" hreflang="es">ES</a></span>
-</div></nav>
-<header class="wrap hero">
-<div>
-<span class="mono">Mechanical Engineering · ETSIDI – UPM · Madrid</span>
-<h1>Marcos Flores <em>Panadero</em></h1>
-<p class="bio">I need to understand how things work before I can call them done. That's what led me to Mechanical Engineering at ETSIDI. I design, manufacture and automate: from 3D model to real part.</p>
-<p class="status">Available for internships in Madrid</p>
-<div class="btns"><a class="btn main" href="#proyectos">See projects</a><a class="btn" href="CV.pdf" target="_blank" rel="noopener">Download CV</a></div>
+<header class="top"><div class="in">
+<nav class="bar"><a href="#exprimidora">Juicer</a><a href="#cnc">CNC part</a><a href="#cv">Background</a><a href="#contacto">Contact</a><a href="https://www.marcosflorespanadero.es/" hreflang="es" lang="es">Español</a></nav>
+<div class="hero"><div class="t">
+<h1>Marcos Flores Panadero</h1>
+<p>I study Mechanical Engineering at ETSIDI, UPM's industrial engineering school in Madrid. I am interested in mechanical design, manufacturing and thermal engineering.</p>
+<p>Available for internships in Madrid.</p>
+<div class="links"><a href="CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a><a href="mailto:marcosflores2222@gmail.com">Email me</a><a href="https://www.linkedin.com/in/marcosflorespanaderoigmec/" target="_blank" rel="noopener">LinkedIn</a></div>
 </div>
-<img src="foto.jpg" alt="Marcos Flores Panadero" width="200" height="200">
-</header>
+<img src="despiece.png" width="1000" height="1598" alt="Exploded view of the juicer: cone, strainer, jug and motor base"></div>
+</div></header>
 <main>
-<section id="proyectos"><div class="wrap">
-<h2>Projects</h2>
-<p class="intro">Degree work, with drawings and reports to download (documents in Spanish).</p>
-<div class="proj">
-<article class="card">
-<div class="pic"><img src="pieza-cnc.png" alt="3D simulation of the part in the last machining phase" width="462" height="427"></div>
-<div class="body"><h3>CNC machining of a part</h3><p>From idea to machine: 3D design in Inventor, drawings in AutoCAD, tool selection with Sandvik Coromant, CAM programming in Fusion 360 and real machining on a CNC lathe and milling machine with WinUnisoft.</p><span class="mono tags">Inventor · AutoCAD · Fusion 360 · G-code · WinUnisoft</span><a class="btn" href="FloresPanadero_Marcos.pdf" target="_blank" rel="noopener">Manufacturing report (PDF, 6 MB)</a></div>
-</article>
-<article class="card">
-<div class="pic white"><img src="exprimidora.png" alt="Exploded view of the juicer: cone, strainer, jug and motor base" width="690" height="1080"></div>
-<div class="body"><h3>Orange juicer</h3><p>Full 3D model in Autodesk Inventor: cone, strainer, jug and motor base, with assembly, tolerances and an assembly video. Assembly and part drawings dimensioned to ISO standards.</p><span class="mono tags">Inventor · Assembly · ISO drawings</span><a class="btn" href="Planos.pdf" target="_blank" rel="noopener">Drawings (PDF, 0.4 MB)</a></div>
-</article>
-<article class="card"><div class="body"><h3>Siemens PLC automation</h3><p>Step 7 programming of a sequence with double-acting pneumatic cylinders: GRAFCET, OB1 and OB100 blocks and PLCSIM simulation. Done in pairs.</p><span class="mono tags">Step 7 · GRAFCET · PLCSIM</span></div></article>
-<article class="card"><div class="body"><h3>Materials selection</h3><p>Comparison of materials for mechanical components with Ansys Granta and Ashby's methodology, by strength, weight and cost.</p><span class="mono tags">Ansys Granta · Ashby</span></div></article>
-</div>
-</div></section>
-<section id="trayectoria"><div class="wrap">
-<h2>Background</h2>
-<div class="row"><span class="mono">Dec 2026 – May 2027</span><div><h3>University collaboration grant</h3><span class="org">Universidad Politécnica de Madrid</span><p>CAD modelling and 3D printing.</p></div></div>
-<div class="row"><span class="mono">Oct 2026</span><div><h3>Sika Hackathon</h3><span class="org">Participant</span></div></div>
-<div class="row"><span class="mono">2023 – present</span><div><h3>Bachelor's Degree in Mechanical Engineering</h3><span class="org">ETSIDI · Universidad Politécnica de Madrid</span><p>148.5 of 240 ECTS completed. This year I am taking 3rd and 4th year subjects, including Machine Design, Thermal Engineering and Computer-Aided Manufacturing.</p></div></div>
-<div class="row"><span class="mono">2022 – present</span><div><h3>Private tutor</h3><span class="org">Advanced Excel and Mathematics · Madrid</span><p>Lessons in pivot tables, advanced formulas and mathematics for secondary and pre-university students.</p></div></div>
-</div></section>
-<section id="herramientas"><div class="wrap">
-<h2>Tools</h2>
-<dl><dt>CAD design</dt><dd>Autodesk Inventor, AutoCAD</dd><dt>CAM and CNC</dt><dd>Fusion 360, WinUnisoft, lathe and milling machine</dd><dt>Automation</dt><dd>Siemens PLC (Step 7)</dd><dt>Calculation and materials</dt><dd>MITCalc, SAM, Ansys Granta</dd><dt>Workshop</dt><dd>Welding, metrology</dd><dt>Office</dt><dd>Advanced Excel, Word, PowerPoint</dd><dt>Languages</dt><dd>Native Spanish, English B2 (LanguageCert), preparing for C1</dd></dl>
-</div></section>
-<section id="contacto"><div class="wrap">
-<h2>Contact</h2>
-<p class="intro" style="margin-bottom:0">Write to me by email or on LinkedIn.</p>
-<div class="btns"><a class="btn main" href="mailto:marcosflores2222@gmail.com">Send an email</a><a class="btn" href="https://www.linkedin.com/in/marcosflorespanaderoigmec/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="CV.pdf" target="_blank" rel="noopener">Download CV</a></div>
-</div></section>
+<section class="in a" id="exprimidora">
+<div class="txt"><h2>Orange juicer</h2>
+<p>I modelled the whole assembly in Autodesk Inventor: the cone, the strainer, the jug and the motor base. It includes the assembly, the tolerances and an assembly video.</p>
+<p>The drawings cover the exploded view, the assembly and each part, dimensioned to ISO standards.</p>
+<p><a href="Planos.pdf" target="_blank" rel="noopener">See the drawings (PDF in Spanish, 0.4 MB)</a></p></div>
+<figure><a href="Planos.pdf" target="_blank" rel="noopener"><img src="plano-jarra.png" width="1200" height="1679" loading="lazy" alt="Dimensioned drawing of the jug with section, plan and perspective views"></a><figcaption>Drawing E-03, the jug.</figcaption></figure>
+</section>
+<section class="in sec" id="cnc">
+<div class="b"><figure><img src="puntos-cnc.jpg" width="1400" height="1201" loading="lazy" alt="View of the part with diameters and coordinates handwritten in red"><figcaption>My notes with the coordinates of each point, before writing the program.</figcaption></figure>
+<div class="txt"><h2>CNC machined part</h2>
+<p>I designed the part in Inventor, made the drawings in AutoCAD and chose the tools with Sandvik Coromant. CAM programming was done in Fusion 360 and machining on a CNC lathe and milling machine with WinUnisoft.</p>
+<p>The report covers the machining phases, the cutting parameters and the ISO code program.</p>
+<p><a href="FloresPanadero_Marcos.pdf" target="_blank" rel="noopener">Read the report (PDF in Spanish, 6 MB)</a></p></div></div>
+<figure><div class="seq"><img src="fase-1.png" loading="lazy" alt=""><img src="fase-2.png" loading="lazy" alt=""><img src="fase-3.png" loading="lazy" alt=""><img src="fase-4.png" loading="lazy" alt=""><img src="fase-5.png" loading="lazy" alt=""></div><figcaption>Machining simulation, from roughing to the last phase.</figcaption></figure>
+<div class="two"><div><h3>Siemens PLC automation</h3><p>A sequence with double-acting pneumatic cylinders programmed in Step 7: GRAFCET, OB1 and OB100 blocks and PLCSIM simulation. Done in pairs.</p></div>
+<div><h3>Materials selection</h3><p>Comparison of materials for mechanical components with Ansys Granta and Ashby's methodology, by strength, weight and cost.</p></div></div>
+</section>
+<section class="in sec cv" id="cv">
+<div><h2>Background</h2><ul><li><span>Dec 2026 – May 2027</span><div><h3>Collaboration grant, UPM</h3><p>CAD modelling and 3D printing.</p></div></li>
+<li><span>Oct 2026</span><div><h3>Sika Hackathon</h3><p>Participant.</p></div></li>
+<li><span>2023 – present</span><div><h3>Degree in Mechanical Engineering, ETSIDI-UPM</h3><p>148.5 of 240 ECTS completed. Taking 3rd and 4th year subjects this year.</p></div></li>
+<li><span>2022 – present</span><div><h3>Private tutor</h3><p>Advanced Excel and Mathematics for secondary and pre-university students.</p></div></li></ul></div>
+<div><h2>What I work with</h2><dl><dt>CAD</dt><dd>Autodesk Inventor, AutoCAD</dd>
+<dt>CAM and CNC</dt><dd>Fusion 360, WinUnisoft, lathe and milling machine</dd>
+<dt>PLC</dt><dd>Siemens Step 7</dd>
+<dt>Calculation</dt><dd>MITCalc, SAM, Ansys Granta</dd>
+<dt>Workshop</dt><dd>Welding, metrology</dd>
+<dt>Office</dt><dd>Advanced Excel, Word, PowerPoint</dd>
+<dt>Languages</dt><dd>Native Spanish, English B2 (preparing for C1)</dd></dl></div>
+</section>
 </main>
-<footer><div class="wrap mono">Marcos Flores Panadero · Madrid, Spain</div></footer>
+<footer class="end" id="contacto"><div class="in"><div><h2>Contact</h2>
+<a class="m" href="mailto:marcosflores2222@gmail.com">marcosflores2222@gmail.com</a>
+<div class="links"><a href="https://www.linkedin.com/in/marcosflorespanaderoigmec/" target="_blank" rel="noopener">LinkedIn</a><a href="CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a></div></div>
+<img src="foto.jpg" width="200" height="200" alt="Marcos Flores Panadero"></div></footer>
 </body>
 </html>
